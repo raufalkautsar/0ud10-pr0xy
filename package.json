@@ -1,0 +1,28 @@
+{
+  "name": "music_bot",
+  "version": "1.0.0",
+  "description": "still under development.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raufalkautsar/0ud10-pr0xy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/raufalkautsar/0ud10-pr0xy/issues"
+  },
+  "homepage": "https://github.com/raufalkautsar/0ud10-pr0xy#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2"
+  }
+}
